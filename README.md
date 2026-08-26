@@ -1,4 +1,4 @@
-# ⚡ Enterprise REST Assured API & Microservices Automation Framework
+# Enterprise REST Assured API & Microservices Automation Framework
 
 [![Build Status](https://img.shields.io/badge/Build-Passing-brightgreen?style=for-the-badge&logo=githubactions)](https://github.com/shreya0915/Rest-Assured-API-Automation/actions)
 [![Java](https://img.shields.io/badge/Java-17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.oracle.com/java/)
@@ -10,7 +10,7 @@ A scalable, production-ready **REST API & Microservices Automation Framework** e
 
 ---
 
-## 🏗️ Architecture & Framework Highlights
+## Architecture & Framework Highlights
 
 - **POJO Serialization & Deserialization:** Strong typing using Jackson annotations (`@JsonInclude`, `@JsonIgnoreProperties`) for payload handling.
 - **JSON Schema Validation:** Automated JSON Schema compliance validation against Draft-07 contracts.
@@ -36,48 +36,48 @@ graph TD
 
 ---
 
-## 📁 Directory Structure
+## Directory Structure
 
 ```text
 Rest-Assured-API-Automation/
-├── .github/
-│   └── workflows/
-│       └── api-tests.yml             # GitHub Actions CI/CD Workflow
-├── src/
-│   ├── main/
-│   │   ├── java/com/api/
-│   │   │   ├── endpoints/
-│   │   │   │   └── Routes.java       # Centralized API route constants
-│   │   │   ├── listeners/
-│   │   │   │   └── ExtentReportListener.java # Custom ExtentReports test listener
-│   │   │   ├── pojo/
-│   │   │   │   ├── AuthRequest.java  # POJO for login/register payloads
-│   │   │   │   ├── AuthResponse.java # POJO for auth tokens
-│   │   │   │   ├── UserRequest.java  # POJO for user creation/updates
-│   │   │   │   └── UserResponse.java # POJO for user response parsing
-│   │   │   └── specs/
-│   │   │       └── RequestResponseSpecs.java # Reusable request/response builders
-│   │   └── resources/
-│   │       ├── config.properties     # Base URIs and timeouts
-│   │       └── schemas/
-│   │           ├── user-schema.json       # JSON Schema contract for single user
-│   │           └── users-list-schema.json # JSON Schema contract for user list
-│   └── test/
-│       ├── java/com/api/
-│       │   ├── base/
-│       │   │   └── BaseTest.java          # Test setup & configuration
-│       │   └── tests/
-│       │       ├── UserCrudTests.java     # Full CRUD & Schema tests
-│       │       └── AuthAndNegativeTests.java # Token auth & 400 Bad Request tests
-│       └── resources/
-│           └── testng.xml                 # TestNG suite runner
-├── pom.xml                                # Maven dependencies & surefire plugins
-└── README.md
+ .github/
+    workflows/
+        api-tests.yml             # GitHub Actions CI/CD Workflow
+ src/
+    main/
+       java/com/api/
+          endpoints/
+             Routes.java       # Centralized API route constants
+          listeners/
+             ExtentReportListener.java # Custom ExtentReports test listener
+          pojo/
+             AuthRequest.java  # POJO for login/register payloads
+             AuthResponse.java # POJO for auth tokens
+             UserRequest.java  # POJO for user creation/updates
+             UserResponse.java # POJO for user response parsing
+          specs/
+              RequestResponseSpecs.java # Reusable request/response builders
+       resources/
+           config.properties     # Base URIs and timeouts
+           schemas/
+               user-schema.json       # JSON Schema contract for single user
+               users-list-schema.json # JSON Schema contract for user list
+    test/
+        java/com/api/
+           base/
+              BaseTest.java          # Test setup & configuration
+           tests/
+               UserCrudTests.java     # Full CRUD & Schema tests
+               AuthAndNegativeTests.java # Token auth & 400 Bad Request tests
+        resources/
+            testng.xml                 # TestNG suite runner
+ pom.xml                                # Maven dependencies & surefire plugins
+ README.md
 ```
 
 ---
 
-## 🧪 API Endpoints Covered
+## API Endpoints Covered
 
 | Method | Endpoint | Description | Expected Status |
 | :--- | :--- | :--- | :--- |
@@ -94,7 +94,7 @@ Rest-Assured-API-Automation/
 
 ---
 
-## 🚀 How to Run Tests Locally
+## How to Run Tests Locally
 
 ```bash
 # Execute entire API test suite
@@ -103,14 +103,14 @@ mvn clean test
 
 ---
 
-## 📊 Viewing Test Reports
+## Viewing Test Reports
 
 - **ExtentReports Dashboard:** Open `test-output/ExtentReport.html` in any browser to view detailed execution graphs and step logs.
 - **Surefire Test Reports:** Open `target/surefire-reports/index.html`.
 
 ---
 
-## 🤖 Continuous Integration (GitHub Actions)
+## Continuous Integration (GitHub Actions)
 
 Every commit pushed to `main` automatically triggers the `.github/workflows/api-tests.yml` pipeline:
 1. Spawns an Ubuntu runner with JDK 17.
@@ -119,5 +119,5 @@ Every commit pushed to `main` automatically triggers the `.github/workflows/api-
 
 ---
 
-## 👩‍💻 Author
+## ‍ Author
 - **Shreya Mattewada** - [LinkedIn](https://www.linkedin.com/in/shreya-mattewada-5877b2213/) • [GitHub](https://github.com/shreya0915)
